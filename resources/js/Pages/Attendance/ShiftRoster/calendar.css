@@ -1,0 +1,19 @@
+.calendar {
+    width: 100%;
+    overflow-x: auto;
+    /* border-radius: 5px; */
+    margin-bottom: 30px;
+}
+
+.nrap {
+    /* width: 100%; */
+    width: 98%;
+    overflow-x: scroll;
+    /* border-radius: 5px; */
+    white-space: nowrap;
+}
+
+.mergin {
+    margin-top: 20px;
+}
+

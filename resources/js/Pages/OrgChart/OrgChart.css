@@ -1,0 +1,109 @@
+/* OrgChart.css */
+
+.orgchart-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    position: relative; /* Needed for positioning lines from parent */
+}
+
+.orgchart-node-wrapper {
+    position: relative;
+    margin-bottom: 50px; /* Space for connecting lines below */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.orgchart-card {
+    width: 22rem; /* Matches your current width */
+    z-index: 10; /* Ensures card is above lines */
+    background-color: #fff; /* Ensure background is solid */
+    border-radius: 0.25rem; /* Bootstrap's default for cards */
+}
+
+.orgchart-children-container {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    padding-top: 50px; /* Space for vertical line from parent */
+    width: 100%;
+}
+
+.orgchart-children-container > .orgchart-node-wrapper {
+    flex: 1; /* Distribute children equally */
+    margin: 0 15px; /* Space between children */
+}
+
+/* --- Connecting Lines --- */
+
+/* Vertical line from parent to horizontal line */
+.orgchart-node-wrapper::after {
+    content: "";
+    position: absolute;
+    bottom: -50px; /* Adjust based on margin-bottom and line length */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 50px; /* Length of the vertical line */
+    background-color: #ccc;
+    z-index: 5; /* Below the card, above the horizontal line */
+    display: block; /* Ensure it's always block */
+}
+
+/* Hide the pseudo-element for nodes that have no parent (root node) */
+.orgchart-container > .orgchart-node-wrapper::after {
+    display: none;
+}
+
+
+/* Horizontal line connecting children */
+.orgchart-children-container::before {
+    content: "";
+    position: absolute;
+    top: 25px; /* Half of padding-top */
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #ccc;
+    z-index: 4; /* Below vertical lines */
+}
+
+/* Vertical lines from horizontal line to children */
+.orgchart-children-container > .orgchart-node-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 0; /* Aligned with the top of the child's node-wrapper */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 25px; /* Length of the vertical line from horizontal to child */
+    background-color: #ccc;
+    z-index: 5;
+}
+
+/* Adjust button position */
+.orgchart-toggle-btn {
+    bottom: -15px !important; /* Move button to sit on the line */
+    z-index: 15; /* Ensure button is above lines */
+    border-color: #ccc !important;
+}
+
+/* Specific adjustments for the icon and text alignment */
+.orgchart-card .card-body .d-flex {
+    align-items: flex-start; /* Align icon and text at the top */
+}
+
+.orgchart-card .card-body .d-flex > div:first-child {
+    margin-right: 10px; /* Space between icon and text */
+}
+
+.orgchart-card .card-body .d-flex > div:last-child {
+    text-align: left; /* Align text content to the left within its div */
+    flex-grow: 1;
+}
+
+.orgchart-card h5, .orgchart-card p {
+    text-align: left; /* Explicitly align text left for a cleaner look */
+}

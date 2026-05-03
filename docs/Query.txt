@@ -1,0 +1,9 @@
+
+ //Hierarchy Select
+
+where upper_label == data.upper_label AND
+ where company_definition_id == (data.company_definition_id - 1) 
+
+// Tree Display
+where upper_label == NULL AND
+ where (function (Builder) ) company_definition_id 

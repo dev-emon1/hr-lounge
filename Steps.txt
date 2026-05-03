@@ -1,0 +1,39 @@
+
+01. Multi Auth
+https://laraveltuts.com/laravel-9-user-roles-and-permissions-tutorial-example/
+
+php artisan migrate:fresh --seed
+php artisan db:seed --class=PermissionTableSeeder
+php artisan db:seed --class=CreateAdminUserSeeder
+
+02. Category.Sub Category, Sub Sub Category
+
+Category: https://lukasmarkevicius.com/blog/how-to-create-categories-and-subcategories-using-laravel#:~:text=The%20first%20command%20creates%20a,additional%20column%20to%20the%20table.
+
+Sub Sub Category: https://91techsquare.com/how-to-create-multilevel-category-and-subcategory-in-laravel/
+
+
+store 
+       $data['created_by'] = auth()->user()->id;
+
+       update 
+
+        $data['updated_by'] = auth()->user()->id;
+
+
+        destroy 
+
+
+        $user = User::find($id);
+
+        if ($user) {
+            $user->deleted_by = auth()->user()->id;
+            $user->save();
+            $user->delete();
+            
+            return redirect()->route('users.index')
+                ->with('success', 'Data Trashted Successfully');
+        }    
+
+        return redirect()->route('users.index')
+            ->with('error', 'Data not found');

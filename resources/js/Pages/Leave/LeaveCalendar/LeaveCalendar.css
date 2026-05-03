@@ -1,0 +1,119 @@
+.card {
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-select-sm {
+  font-size: 0.875rem;
+  padding: 0.25rem 2rem 0.25rem 0.5rem;
+  border-radius: 5px;
+}
+
+.card-header {
+    padding: 0.5rem 1rem;
+}
+
+table th,
+table td {
+    width: 14.28%;
+    height: 30px;
+    padding: 2px !important;
+}
+
+.table-sm td {
+    font-size: 0.8rem;
+}
+
+.table-sm td,
+.table-sm th {
+    padding: 2px !important;
+    font-size: 12px;
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+td {
+    transition: background-color 0.2s ease;
+}
+
+td:hover {
+    opacity: 0.85;
+}
+/* .table-bordered > :not(caption) > * > * {
+    border-width: 1px;
+} */
+
+/* Holiday styles */
+.holiday {
+    background-color: #ffebee;
+}
+
+.continuous-holiday {
+    background-color: #e3f2fd;
+}
+
+.recurring-holiday {
+    background-color: #fff3e0;
+}
+
+/* Calendar cell hover effect */
+td:not(:empty):hover {
+  background-color: #f8f9fa;
+  cursor: default;
+}
+
+.calendar-cell.daytype-holiday {
+  background-color: #ffcccc; /* Light red */
+}
+.calendar-cell.daytype-weekend {
+  background-color: #cceeff; /* Light blue */
+}
+.calendar-cell.daytype-working {
+  background-color: #ccffcc; /* Light green */
+}
+
+/* Style the popup menu */
+.popup-menu {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1050;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+
+/* .cursor-pointer {
+  cursor: pointer;
+} */
+
+/* .hover-bg-light:hover {
+  background-color: #f8f9fa;
+} */
+
+/* td.cursor-pointer:hover {
+  background-color: #f8f9fa;
+} */
+
+/* Day type colors */
+/* .bg-danger.bg-opacity-10 {
+  background-color: rgba(220, 53, 69, 0.1) !important;
+} */
+
+/* .bg-success.bg-opacity-10 {
+  background-color: rgba(40, 167, 69, 0.1) !important;
+} */
+
+/* .bg-warning.bg-opacity-10 {
+  background-color: rgba(255, 193, 7, 0.1) !important;
+} */
+
+/* .bg-primary.bg-opacity-10 {
+  background-color: rgba(0, 123, 255, 0.1) !important;
+} */

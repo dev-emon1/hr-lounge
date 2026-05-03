@@ -1,0 +1,143 @@
+[
+    {
+      "id": 1,
+      "company_definition_id": null,
+      "hierarchy_name": "Demo Group",
+      "upper_label": null,
+      "parent_label": 1
+    },
+    {
+      "id": 2,
+      "company_definition_id": null,
+      "hierarchy_name": "Demo International Ltd.",
+      "upper_label": 1,
+      "parent_label": 2
+    },
+    {
+      "id": 3,
+      "company_definition_id": null,
+      "hierarchy_name": "Demo Logistics Ltd.",
+      "upper_label": 1,
+      "parent_label": 2
+    },
+    {
+      "id": 4,
+      "company_definition_id": null,
+      "hierarchy_name": "Head Office",
+      "upper_label": 2,
+      "parent_label": 3
+    },
+    {
+      "id": 5,
+      "company_definition_id": null,
+      "hierarchy_name": "Banani Office",
+      "upper_label": 2,
+      "parent_label": 3
+    },
+    {
+      "id": 6,
+      "company_definition_id": null,
+      "hierarchy_name": "IT",
+      "upper_label": 2,
+      "parent_label": 3
+    },
+    {
+      "id": 7,
+      "company_definition_id": null,
+      "hierarchy_name": "HR & Admin",
+      "upper_label": 2,
+      "parent_label": 3
+    },
+    {
+      "id": 8,
+      "company_definition_id": null,
+      "hierarchy_name": "Sales",
+      "upper_label": 2,
+      "parent_label": 3
+    },
+    {
+      "id": 9,
+      "company_definition_id": null,
+      "hierarchy_name": "Banani Office",
+      "upper_label": 3,
+      "parent_label": 3
+    },
+    {
+      "id": 10,
+      "company_definition_id": null,
+      "hierarchy_name": "Uttara Office",
+      "upper_label": 3,
+      "parent_label": 3
+    },
+    {
+      "id": 11,
+      "company_definition_id": null,
+      "hierarchy_name": "IT",
+      "upper_label": 3,
+      "parent_label": 3
+    },
+    {
+      "id": 12,
+      "company_definition_id": null,
+      "hierarchy_name": "HR & Admin",
+      "upper_label": 3,
+      "parent_label": 3
+    },
+    {
+      "id": 13,
+      "company_definition_id": null,
+      "hierarchy_name": "Sales",
+      "upper_label": 3,
+      "parent_label": 3
+    },
+    {
+      "id": 14,
+      "company_definition_id": null,
+      "hierarchy_name": "Finance & Accounts",
+      "upper_label": 2,
+      "parent_label": 4
+    },
+    {
+      "id": 15,
+      "company_definition_id": null,
+      "hierarchy_name": "HR & Admin",
+      "upper_label": 2,
+      "parent_label": 4
+    },
+    {
+      "id": 16,
+      "company_definition_id": null,
+      "hierarchy_name": "Store",
+      "upper_label": 2,
+      "parent_label": 5
+    },
+    {
+      "id": 17,
+      "company_definition_id": null,
+      "hierarchy_name": "Purchase",
+      "upper_label": 2,
+      "parent_label": 5
+    },
+    {
+      "id": 18,
+      "company_definition_id": null,
+      "hierarchy_name": "Audit",
+      "upper_label": 2,
+      "parent_label": 14
+    },
+    {
+      "id": 19,
+      "company_definition_id": null,
+      "hierarchy_name": "Compliance",
+      "upper_label": 2,
+      "parent_label": 18
+    },
+    {
+      "id": 20,
+      "company_definition_id": null,
+      "hierarchy_name": "Accounts 2",
+      "upper_label": 3,
+      "parent_label": 9
+    }
+  ]
+  

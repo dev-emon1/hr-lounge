@@ -1,0 +1,15 @@
+
+  /* Position the toast container to the center (both vertically and horizontally) */
+  .Toastify__toast-container {
+    top: 13%;
+    /* left: 100%; */
+    /* transform: translate(-50%, -50%); */
+    right: 0;
+    bottom: auto;
+  }
+  /* .Toastify__toast-theme--light{
+
+  } */
+
+  
+  

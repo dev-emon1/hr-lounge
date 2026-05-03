@@ -1,0 +1,144 @@
+use App\Models\admin\Employee;
+use App\Models\admin\ReportHierarchy;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee->first_name;
+use App\Models\admin\Employee;
+use App\Models\admin\ReportHierarchy;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee->first_name;
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee->first_name;
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee;
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee();
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee();
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee();
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee()->first_name;
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1]->employee->first_name;
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[2]->employee->first_name;
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::get();
+$reportings[2];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::get();
+$reportings[1];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1];
+use App\Models\admin\Employee;
+use App\Models\employee\Reporting;
+
+
+$reportings = Reporting::with('employee')->get();
+$reportings[1];

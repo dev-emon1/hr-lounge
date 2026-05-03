@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.p-node-toggler{
+    background-color: rgb(242, 243, 243);
+    padding: 3px;
+}
+.p-organizationchart-lines{
+    /* background-color: aqua;
+    height: 2px;
+    width: 3px; */
+}
+
+.p-organizationchart-node-content{
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+
+/* import '../../../css/tailwind.css' */

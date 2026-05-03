@@ -1,0 +1,18 @@
+.calendar {
+    height: auto;
+    overflow-y: auto;
+    /* border-radius: 5px; */
+    margin-bottom: 30px;
+}
+
+.nrap {
+    /* width: 100%; */
+    height: auto;
+    overflow-y: scroll;
+    /* border-radius: 5px; */
+    white-space: nowrap;
+}
+
+.mergin {
+    margin-top: 20px;
+}
